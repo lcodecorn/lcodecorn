@@ -24,7 +24,7 @@
 
 | Project | What it does | Stack | Demo |
 |---|---|---|---|
-| 🚕 [**NYC Taxi MLOps**](https://github.com/lcodecorn/Taxi_MLOPS_pipeline) | End-to-end MLOps pipeline forecasting demand, profitability, competition and tips by NYC zone/hour, with automated orchestration, experiment tracking, model optimization and AWS deployment. | Airflow · MLflow · Optuna · LightGBM · XGBoost · DuckDB · FastAPI · AWS (S3, EC2, Lambda, EventBridge) | [▶ Live](https://lcodecorn-nyc-taxi.hf.space) |
+| 🚕 [**nyc-taxi-mlops**](https://github.com/lcodecorn/nyc-taxi-mlops) | End-to-end MLOps pipeline forecasting demand, profitability, competition and tips by NYC zone/hour, with automated orchestration, experiment tracking, model optimization and AWS deployment. | Airflow · MLflow · Optuna · LightGBM · XGBoost · DuckDB · FastAPI · AWS (S3, EC2, Lambda, EventBridge) | [▶ Live](https://lcodecorn-nyc-taxi.hf.space) |
 | 🍄 [**FungiApp**](https://github.com/lcodecorn/FungiApp) | Mushroom species classifier (fine-tuned VGG19) returning top-3 species and an edibility label, tuned for toxic-species recall (94%) | PyTorch · TorchVision · Streamlit · Docker · S3 | [▶ Live](https://lcodecorn-fungiproject.hf.space) |
 | 🏠 [**ImmoParis**](https://github.com/lcodecorn/ImmoParis) | Paris price-per-m² prediction from DVF transactions and metro proximity, R² 0.91, including a Random Forest coded from scratch in NumPy | scikit-learn · CatBoost · NumPy · KMeans · BallTree · Streamlit | |
 
