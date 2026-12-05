@@ -1,81 +1,157 @@
-<h1 align="center">Hi, I'm Léo 👋</h1>
-<h3 align="center">Data Scientist & ML Engineer · I build end-to-end ML systems from data to deployment</h3>
+# 👋 Hi, I'm Lucas!
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/leo-souris"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sourisleo0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://huggingface.co/lcodecorn"><img src="https://img.shields.io/badge/HuggingFace-ffcc00?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
-  <img src="https://img.shields.io/badge/Paris-Open%20to%20work-2ea44f?style=for-the-badge" />
-</p>
+### 🧑‍💻 Junior Data Scientist | Machine Learning Engineer | Python
 
----
+I'm passionate about **Data Science, Machine Learning and building end-to-end AI solutions**.
 
-### 🧭 About me
+I enjoy working across the entire machine learning lifecycle: from data collection and preprocessing to feature engineering, model development, evaluation and deployment.
 
-- 🎓 Data Science & Engineering graduate - Jedha, AI Architect (RNCP Level 7)
-- 🛠️ I build end-to-end ML systems: ingestion, feature engineering, training, tracking, serving, dashboards
-- ☁️ MLOps: orchestration with Airflow, experiment tracking/model registry with MLflow, containerization with Docker, deployment on AWS
-- 🎨 Background in freelance web design (since 2023), so I care about how results are shown, not only computed
-- 🔭 Currently exploring geospatial data science
+My projects combine analytical thinking with software engineering, with a particular interest in building **reproducible, scalable and reliable machine learning systems**.
+
+🎯 Currently looking for opportunities in **Data Science, Applied Machine Learning and Machine Learning Engineering**.
 
 ---
 
-### 🚀 Featured projects
+## 🚀 Featured Projects
 
-| Project | What it does | Stack | Demo |
-|---|---|---|---|
-| 🚕 [**nyc-taxi-mlops**](https://github.com/lcodecorn/nyc-taxi-mlops) | End-to-end MLOps pipeline forecasting demand, profitability, competition and tips by NYC zone/hour, with automated orchestration, experiment tracking, model optimization and AWS deployment. | Airflow · MLflow · Optuna · LightGBM · XGBoost · DuckDB · FastAPI · AWS (S3, EC2, Lambda, EventBridge) | [▶ Live](https://lcodecorn-nyc-taxi.hf.space) |
-| 🍄 [**FungiApp**](https://github.com/lcodecorn/FungiApp) | Mushroom species classifier (fine-tuned VGG19) returning top-3 species and an edibility label, tuned for toxic-species recall (94%) | PyTorch · TorchVision · Streamlit · Docker · S3 | [▶ Live](https://lcodecorn-fungiproject.hf.space) |
-| 🏠 [**ImmoParis**](https://github.com/lcodecorn/ImmoParis) | Paris price-per-m² prediction from DVF transactions and metro proximity, R² 0.91, including a Random Forest coded from scratch in NumPy | scikit-learn · CatBoost · NumPy · KMeans · BallTree · Streamlit | |
+### 🚕 [NYC Taxi MLOps](https://github.com/lcodecorn/nyc-taxi-mlops)
+**End-to-end Machine Learning & MLOps**
+
+An end-to-end machine learning project focused on building and operationalising an ML workflow.
+
+- ⚙️ Workflow orchestration with Apache Airflow.
+- 📊 Experiment tracking with MLflow.
+- 🤖 Model training using LightGBM and XGBoost.
+- 🚀 Model serving with FastAPI.
+- 🐳 Containerisation with Docker.
+- ☁️ Cloud automation and monitoring.
+
+**Tech stack:** Python · Airflow · MLflow · LightGBM · XGBoost · FastAPI · Docker · AWS
+
+### 🌍 [Cliodynamics](https://github.com/lcodecorn/Cliodynamics)
+**Data Science · Predictive Modelling · Data Engineering**
+
+A research-oriented data science project exploring the relationship between historical, political, economic and demographic indicators and conflict dynamics.
+
+- 🌐 Integration of multiple international data sources.
+- 🏗️ Data transformation and modelling with dbt.
+- ❄️ Snowflake integration for cloud data warehousing and analytical data management.
+- 📈 Construction of country-year analytical datasets.
+- 🧠 Predictive modelling and temporal evaluation.
+- 📊 Data exploration and visualisation.
+
+**Tech stack:** Python · SQL · Snowflake · dbt · Machine Learning · Data Engineering
+
+### 🏠 [ImmoParis](https://github.com/lcodecorn/ImmoParis)
+**Applied Machine Learning · Predictive Analytics**
+
+A machine learning project focused on predicting real estate prices in Paris.
+
+- 🧹 Data cleaning and preprocessing.
+- 📍 Geographic and temporal feature engineering.
+- 🤖 Development and comparison of machine learning models.
+- 📊 Model evaluation and performance analysis.
+- 🌐 Interactive application for exploring predictions.
+
+**Tech stack:** Python · Pandas · NumPy · Scikit-learn · Machine Learning · Streamlit
 
 ---
 
-### 🧰 Tech stack
+## 🧪 Other Projects
 
-**Languages & data**
+| Project | Description | Main focus |
+|---|---|---|
+| 🍄 [FungiApp](https://github.com/lcodecorn/FungiApp) | Mushroom image classification using transfer learning | Computer Vision · Deep Learning |
+| 🚗 [Getaround](https://github.com/lcodecorn/getaround) | Car rental price prediction and model deployment | Regression · FastAPI |
+| 📚 [CDSD](https://github.com/lcodecorn/CDSD) | Collection of data science and machine learning projects | Data Analysis · ML · NLP |
+| 🏨 [ScraperHotel](https://github.com/lcodecorn/ScraperHotel) | Hotel data collection and exploration | Python · Web Scraping |
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+---
+
+## 🛠️ Technical Skills
+
+### 🐍 Programming & Data Analysis
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Machine learning & deep learning**
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical analysis
+- Feature engineering
+- Data visualisation
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
-![Optuna](https://img.shields.io/badge/Optuna-2C5BB4?style=for-the-badge&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-ffcc00?style=for-the-badge&logo=huggingface&logoColor=black)
+### 🤖 Machine Learning & Deep Learning
 
-**MLOps & cloud**
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=leaflet&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=xgboost&logoColor=white)
 
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+- Regression and classification
+- Model training and evaluation
+- Cross-validation and hyperparameter tuning
+- Ensemble methods
+- Deep Learning and Computer Vision
+
+### ⚙️ Machine Learning Engineering & MLOps
+
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Serving & visualisation**
+- ML pipeline development
+- Experiment tracking
+- Model serving and API development
+- Workflow orchestration
+- Model monitoring
+- Automated testing and CI/CD
 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+### 🏗️ Data Engineering & Cloud
+
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+- Cloud data warehousing
+- SQL-based data transformations
+- Data ingestion and processing
+- Data pipeline development
+- Cloud-based ML workflows
+
+### 🌐 Application Development & Visualisation
+
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-**Web (freelance)**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+- Interactive data applications
+- Data visualisation
+- Model prediction interfaces
 
 ---
 
-<p align="center"><i>Looking for: Data Scientist / ML Engineer roles where I can work on production ML, MLOps, applied AI and data products.</i></p>
+## 🎯 What I'm Looking For
+
+I'm looking for a **junior position in Data Science, Applied Machine Learning or Machine Learning Engineering**.
+
+I'm particularly interested in opportunities where I can:
+
+- 📊 Analyse real-world datasets and extract meaningful insights.
+- 🤖 Develop, evaluate and improve machine learning models.
+- ⚙️ Build reproducible data and ML pipelines.
+- 🚀 Contribute to deploying and maintaining machine learning applications.
+- 🧠 Keep growing at the intersection of Data Science and Software Engineering.
+
+---
+
+## 📫 Let's Connect!
+
+[💬 Interested in my projects? I'd be happy to discuss my work, exchange insights and connect with fellow Data Science and ML enthusiasts!](mailto:sourisleo0@gmail.com)
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to explore my repositories and get in touch.*
