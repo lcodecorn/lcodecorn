@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Lucas!
+# 👋 Hi, I'm Léo!
 
 ### 🧑‍💻 Junior Data Scientist | Machine Learning Engineer | Python
 
